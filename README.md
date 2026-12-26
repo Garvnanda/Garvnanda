@@ -13,7 +13,8 @@
 
 <br/>
 
-<a href="https://drive.google.com/uc?export=download&id=1vyuDpQH3PtbbgRL570gAArXHOVNJyK7e"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/RESUME-0d1117?style=flat-square&logo=adobeacrobatreader&logoColor=ffffff"/><img src="https://img.shields.io/badge/RESUME-ffffff?style=flat-square&logo=adobeacrobatreader&logoColor=000000&color=ffffff" alt="RESUME"/></picture></a>
+<a href="https://github.com/Garvnanda/Garvnanda/raw/main/assets/resume/Garv_Nanda_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/RESUME-0d1117?style=flat-square&logo=adobeacrobatreader&logoColor=ffffff"/><img src="https://img.shields.io/badge/RESUME-ffffff?style=flat-square&logo=adobeacrobatreader&logoColor=000000&color=ffffff" alt="RESUME"/></picture></a>
+<a href="https://garvnanda.engineer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PORTFOLIO-0d1117?style=flat-square&logo=googlechrome&logoColor=ffffff"/><img src="https://img.shields.io/badge/PORTFOLIO-ffffff?style=flat-square&logo=googlechrome&logoColor=000000&color=ffffff" alt="PORTFOLIO"/></picture></a>
 <a href="https://www.linkedin.com/in/garv-nanda-4106b6336"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LINKEDIN-0d1117?style=flat-square&logo=linkedin&logoColor=ffffff"/><img src="https://img.shields.io/badge/LINKEDIN-ffffff?style=flat-square&logo=linkedin&logoColor=000000&color=ffffff" alt="LINKEDIN"/></picture></a>
 <a href="https://www.instagram.com/garvnandaa/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/INSTAGRAM-0d1117?style=flat-square&logo=instagram&logoColor=ffffff"/><img src="https://img.shields.io/badge/INSTAGRAM-ffffff?style=flat-square&logo=instagram&logoColor=000000&color=ffffff" alt="INSTAGRAM"/></picture></a>
 <a href="mailto:garvnanda326@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/EMAIL-0d1117?style=flat-square&logo=gmail&logoColor=ffffff"/><img src="https://img.shields.io/badge/EMAIL-ffffff?style=flat-square&logo=gmail&logoColor=000000&color=ffffff" alt="EMAIL"/></picture></a>
@@ -49,28 +50,37 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/education.svg"/><img src="assets/education.svg" alt="Education — B.Tech CSE, MAIT, CGPA 9.42"/></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s06-projects.svg"/><img src="assets/s06-projects.svg" alt="06 — projects"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg"/><img src="assets/projects.svg" alt="8 projects"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg"/><img src="assets/projects.svg" alt="12 projects — Anchor, Karigar, HORIZON, DeepSight, PromotionGuard, SANN, KSP Crime Intelligence, GallaSaathi, DevLens, BundleFlow, CREATOR_X, DebateMind"/></picture>
 
 <div align="center">
 
+<a href="https://github.com/Garvnanda/anchor"><img src="https://img.shields.io/badge/ANCHOR-Prompt--Injection%20Firewall-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Anchor"/></a>
+<a href="https://github.com/Garvnanda/karigar"><img src="https://img.shields.io/badge/KARIGAR-AI%20Jewellery%20Designer-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Karigar"/></a>
+<a href="https://github.com/Garvnanda/HORIZON"><img src="https://img.shields.io/badge/HORIZON-Attack%20Forecasting-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="HORIZON"/></a>
+<br/><br/>
+<a href="https://github.com/Garvnanda/DEEPSIGHT"><img src="https://img.shields.io/badge/DEEPSIGHT-Sonar%20Debris%20Detection-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="DeepSight"/></a>
 <a href="https://github.com/Garvnanda/automate-india"><img src="https://img.shields.io/badge/PROMOTIONGUARD-Agent%20Governance-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="PromotionGuard"/></a>
 <a href="https://github.com/Garvnanda/SANN"><img src="https://img.shields.io/badge/SANN-Self--Auditing%20NN-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="SANN"/></a>
-<a href="https://github.com/Garvnanda/ksp-crime-intelligence"><img src="https://img.shields.io/badge/KSP%20CRIME%20INTELLIGENCE-Crime%20QA%20AI-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="KSP Crime Intelligence"/></a>
 <br/><br/>
+<a href="https://github.com/Garvnanda/ksp-crime-intelligence"><img src="https://img.shields.io/badge/KSP%20CRIME%20INTELLIGENCE-Crime%20QA%20AI-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="KSP Crime Intelligence"/></a>
 <a href="https://github.com/Garvnanda/galla-sathi"><img src="https://img.shields.io/badge/GALLASAATHI-Voice%20AI%20Copilot-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GallaSaathi"/></a>
 <a href="https://github.com/Garvnanda/devlens"><img src="https://img.shields.io/badge/DEVLENS-AI%20Onboarding%20Navigator-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="DevLens"/></a>
-<a href="https://github.com/Garvnanda/BUNDLEFLOW"><img src="https://img.shields.io/badge/BUNDLEFLOW-Gasless%20Web3%20Payments-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="BundleFlow"/></a>
 <br/><br/>
+<a href="https://github.com/Garvnanda/BUNDLEFLOW"><img src="https://img.shields.io/badge/BUNDLEFLOW-Gasless%20Web3%20Payments-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="BundleFlow"/></a>
 <a href="https://github.com/Garvnanda/CREATOR_X"><img src="https://img.shields.io/badge/CREATOR__X-SocialFi%20Marketplace-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="CREATOR_X"/></a>
 <a href="https://github.com/Garvnanda/debatemind"><img src="https://img.shields.io/badge/DEBATEMIND-Multi--Agent%20RL-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="DebateMind"/></a>
 
 </div>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s07-achievements.svg"/><img src="assets/s07-achievements.svg" alt="07 — achievements"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/achievements.svg"/><img src="assets/achievements.svg" alt="Achievements — VisionX runner-up, Ctrl+Alt+Vibe track winner"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/achievements.svg"/><img src="assets/achievements.svg" alt="Achievements — The Corporate Glitch runner-up, INNOVORTEX 4.0 winner, Hacktoberfest Hack Day 1st place, VisionX runner-up, Ctrl+Alt+Vibe track winner"/></picture>
 
 <div align="center">
 
+<a href="https://github.com/Garvnanda/anchor"><img src="https://img.shields.io/badge/THE%20CORPORATE%20GLITCH-1st%20Runner--Up-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="The Corporate Glitch ’26, 1st Runner-Up"/></a>
+<a href="https://github.com/Garvnanda/karigar"><img src="https://img.shields.io/badge/INNOVORTEX%204.0-Winner-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="INNOVORTEX 4.0, Winner"/></a>
+<a href="https://github.com/Garvnanda/anchor"><img src="https://img.shields.io/badge/HACKTOBERFEST%20HACK%20DAY-1st%20Place-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Hacktoberfest Hack Day 2026, 1st Place"/></a>
+<br/><br/>
 <a href="https://github.com/Garvnanda/devlens"><img src="https://img.shields.io/badge/VISIONX%20HACKATHON-1st%20Runner--Up-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="VisionX Hackathon, 1st Runner-Up"/></a>
 <a href="https://github.com/Garvnanda/BUNDLEFLOW"><img src="https://img.shields.io/badge/CTRL%2BALT%2BVIBE-SmoothSend%20Track%20Winner-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Ctrl+Alt+Vibe, SmoothSend Track Winner"/></a>
 
