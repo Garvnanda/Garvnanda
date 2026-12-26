@@ -1,4 +1,4 @@
-<svg viewBox="0 0 1000 1292" width="1000" height="1292" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Eight projects by Garv Nanda">
+<svg viewBox="0 0 1000 1932" width="1000" height="1932" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Twelve projects by Garv Nanda">
   <style>
     :root { --ink:#222222; --panel:#F8F9FA; --rule:#E1E4E8; --muted:#888888; }
     @media (prefers-color-scheme:dark) { :root { --ink:#DDDDDD; --panel:#161616; --rule:#333333; --muted:#777777; } }
@@ -9,7 +9,7 @@
     .title { fill:var(--ink); font-size:16px; font-weight:700; letter-spacing:.6px; }
     .copy { fill:var(--ink); font-size:12px; opacity:.92; }
     .meta { fill:var(--muted); font-size:10.5px; letter-spacing:.4px; }
-    .r1{animation-delay:.05s}.r2{animation-delay:.10s}.r3{animation-delay:.15s}.r4{animation-delay:.20s}.r5{animation-delay:.25s}.r6{animation-delay:.30s}.r7{animation-delay:.35s}.r8{animation-delay:.40s}
+    .r1{animation-delay:.05s}.r2{animation-delay:.10s}.r3{animation-delay:.15s}.r4{animation-delay:.20s}.r5{animation-delay:.25s}.r6{animation-delay:.30s}.r7{animation-delay:.35s}.r8{animation-delay:.40s}.r9{animation-delay:.45s}.r10{animation-delay:.50s}.r11{animation-delay:.55s}.r12{animation-delay:.60s}
     @media (prefers-reduced-motion:reduce) { .row { animation:none; opacity:1; } }
     :root { --ink: #000000; --panel: #FFFFFF; --rule: #000000; --muted: #000000; }
   </style>
@@ -17,65 +17,100 @@
   <g class="mono">
     <g class="row r1" transform="translate(0 12)">
       <rect class="card" x="48" y="8" width="904" height="140" rx="8"/>
-      <text class="title" x="72" y="34">01 / PROMOTIONGUARD</text>
-      <text class="copy" x="72" y="58">An AI agent-governance system built for a hackathon's agent-security track. An autonomous agent runs a full ML</text>
-      <text class="copy" x="72" y="76">model-promotion pipeline unattended, but every action is checked against a cryptographically signed execution</text>
-      <text class="copy" x="72" y="94">plan instead of a keyword filter — unauthorized calls get hard-blocked or routed to human approval, with a full</text>
-      <text class="copy" x="72" y="112">audit trail. Deployed as a live interactive demo.</text>
-      <text class="meta" x="72" y="134">PYTHON · AI AGENT GOVERNANCE · ML PIPELINE SAFETY · LIVE DEMO</text>
+      <text class="title" x="72" y="34">01 / ANCHOR</text>
+      <text class="copy" x="72" y="58">An open-source prompt-injection firewall for AI agents. Reads open-weight model activations to detect injections</text>
+      <text class="copy" x="72" y="76">hidden in web pages and tool outputs, and blocks protected tool calls before they run. A linear probe on</text>
+      <text class="copy" x="72" y="94">Qwen2.5-0.5B reached 0.998 AUROC on a held-out test set (keyword filter: 0.556). Published on npm with OpenCode</text>
+      <text class="copy" x="72" y="112">and OpenClaw integrations. 1st Place, Hacktoberfest Hack Day 2026 · 1st Runner-Up, The Corporate Glitch ’26.</text>
+      <text class="meta" x="72" y="134">PYTHON · AI AGENT SECURITY · MODEL ACTIVATIONS · QWEN2.5 · NPM</text>
     </g>
     <g class="row r2" transform="translate(0 172)">
       <rect class="card" x="48" y="8" width="904" height="140" rx="8"/>
-      <text class="title" x="72" y="34">02 / SANN</text>
+      <text class="title" x="72" y="34">02 / KARIGAR</text>
+      <text class="copy" x="72" y="58">A multi-agent AI jewellery designer. Turns Hinglish/English requests into three castable 3D designs, each solved</text>
+      <text class="copy" x="72" y="76">to the customer’s gold weight within 0.1 g, with a rendered preview and an itemised quote from the day’s gold</text>
+      <text class="copy" x="72" y="94">rate. Generates and edits Blender meshes, ray-cast checks castability, and verifies mesh weights within 0.5% of</text>
+      <text class="copy" x="72" y="112">closed-form volumes. Backed by ~1,100 automated tests. Winner, INNOVORTEX 4.0.</text>
+      <text class="meta" x="72" y="134">PYTHON · MULTI-AGENT SYSTEMS · BLENDER (BPY) · NONILION · WINNER</text>
+    </g>
+    <g class="row r3" transform="translate(0 332)">
+      <rect class="card" x="48" y="8" width="904" height="140" rx="8"/>
+      <text class="title" x="72" y="34">03 / HORIZON</text>
+      <text class="copy" x="72" y="58">A world-model cyber-defence system (LSTM + Mixture Density Network) that learns per-host network behaviour on</text>
+      <text class="copy" x="72" y="76">CIC-IDS2017 and forecasts attack probability over the next 20 minutes instead of only classifying current</text>
+      <text class="copy" x="72" y="94">traffic. Flags unseen attacks through forecast surprise, simulates counterfactual responses (isolate vs. do</text>
+      <text class="copy" x="72" y="112">nothing), and gives early warning on multi-stage campaigns such as scan-to-DDoS.</text>
+      <text class="meta" x="72" y="134">PYTHON · LSTM · MIXTURE DENSITY NETWORK · FASTAPI · REACT</text>
+    </g>
+    <g class="row r4" transform="translate(0 492)">
+      <rect class="card" x="48" y="8" width="904" height="140" rx="8"/>
+      <text class="title" x="72" y="34">04 / DEEPSIGHT</text>
+      <text class="copy" x="72" y="58">A sonar survey review console that parses raw side-scan sonar (XTF) files, detects man-made seabed debris, and</text>
+      <text class="copy" x="72" y="76">geotags each target with latitude/longitude, an error radius, and real-world size. Trained and compared YOLOv8s</text>
+      <text class="copy" x="72" y="94">and YOLO11s detectors, with WebSocket waterfall playback and a Leaflet map.</text>
+      <text class="meta" x="72" y="134">PYTHON · YOLO · FASTAPI · WEBSOCKETS · REACT · LEAFLET</text>
+    </g>
+    <g class="row r5" transform="translate(0 652)">
+      <rect class="card" x="48" y="8" width="904" height="140" rx="8"/>
+      <text class="title" x="72" y="34">05 / PROMOTIONGUARD</text>
+      <text class="copy" x="72" y="58">An autonomous agent that runs a full ML model-promotion pipeline unattended, with every tool call checked against</text>
+      <text class="copy" x="72" y="76">a signed execution plan through ArmorIQ’s SDK instead of a keyword filter. Hard-blocks tampering with the</text>
+      <text class="copy" x="72" y="94">evaluation set and routes out-of-authority actions (promoting to production) to human approval, with a full</text>
+      <text class="copy" x="72" y="112">audit trail. Built on FastMCP tool servers and deployed as a live demo.</text>
+      <text class="meta" x="72" y="134">PYTHON · AI AGENT GOVERNANCE · ARMORIQ · FASTMCP · LIVE DEMO</text>
+    </g>
+    <g class="row r6" transform="translate(0 812)">
+      <rect class="card" x="48" y="8" width="904" height="140" rx="8"/>
+      <text class="title" x="72" y="34">06 / SANN</text>
       <text class="copy" x="72" y="58">A training-loop auditor that detects data leakage, memorization, shortcut learning, and poisoning attacks in</text>
       <text class="copy" x="72" y="76">real time during model training — instead of catching problems after the fact. Benchmarked against academic</text>
       <text class="copy" x="72" y="94">datasets (Waterbirds, BadNets-CIFAR, ciFAIR) with a full feature-ablation study. In progress.</text>
       <text class="meta" x="72" y="134">PYTHON · PYTORCH · MODEL AUDITING · ML SAFETY RESEARCH</text>
     </g>
-    <g class="row r3" transform="translate(0 332)">
+    <g class="row r7" transform="translate(0 972)">
       <rect class="card" x="48" y="8" width="904" height="140" rx="8"/>
-      <text class="title" x="72" y="34">03 / KSP CRIME INTELLIGENCE</text>
+      <text class="title" x="72" y="34">07 / KSP CRIME INTELLIGENCE</text>
       <text class="copy" x="72" y="58">Built for the Zoho Catalyst Datathon 2026 in partnership with Karnataka State Police. A natural-language</text>
       <text class="copy" x="72" y="76">interface over a crime database that answers investigator questions in plain language, backed by a RandomForest</text>
       <text class="copy" x="72" y="94">offender-risk classifier with SHAP-based explanations and counterfactual generation. Deployed on Zoho Catalyst.</text>
       <text class="meta" x="72" y="134">PYTHON · NLP · SHAP · RANDOMFOREST · ZOHO CATALYST · DATATHON 2026</text>
     </g>
-    <g class="row r4" transform="translate(0 492)">
+    <g class="row r8" transform="translate(0 1132)">
       <rect class="card" x="48" y="8" width="904" height="140" rx="8"/>
-      <text class="title" x="72" y="34">04 / GALLASAATHI</text>
+      <text class="title" x="72" y="34">08 / GALLASAATHI</text>
       <text class="copy" x="72" y="58">A voice-first AI copilot for Indian kirana shopkeepers, built for the Gemma Hackathon (Kaggle, Track “Vaani”).</text>
       <text class="copy" x="72" y="76">Understands code-switched Hindi/Punjabi/English voice commands for udhaar (credit), ledger, and inventory</text>
       <text class="copy" x="72" y="94">tracking, using Gemma fine-tuned via LoRA — with a trust layer that stops and asks for clarification instead</text>
       <text class="copy" x="72" y="112">of guessing when confidence is low.</text>
       <text class="meta" x="72" y="134">TYPESCRIPT · GEMMA · LORA FINE-TUNING · VOICE AI · MULTILINGUAL</text>
     </g>
-    <g class="row r5" transform="translate(0 652)">
+    <g class="row r9" transform="translate(0 1292)">
       <rect class="card" x="48" y="8" width="904" height="140" rx="8"/>
-      <text class="title" x="72" y="34">05 / DEVLENS</text>
+      <text class="title" x="72" y="34">09 / DEVLENS</text>
       <text class="copy" x="72" y="58">An AI onboarding navigator for unfamiliar codebases. Maps GitHub issues to code using hybrid vector search</text>
       <text class="copy" x="72" y="76">(AWS Titan v2 + ChromaDB), mines PR history to explain why code exists, and includes a multilingual</text>
       <text class="copy" x="72" y="94">jargon-simplifier for Hindi, Tamil, and Hinglish. 1st Runner-Up, VisionX Hackathon (GeeksforGeeks).</text>
       <text class="meta" x="72" y="134">PYTHON · RAG · AWS TITAN V2 · CHROMADB · 1ST RUNNER-UP</text>
     </g>
-    <g class="row r6" transform="translate(0 812)">
+    <g class="row r10" transform="translate(0 1452)">
       <rect class="card" x="48" y="8" width="904" height="140" rx="8"/>
-      <text class="title" x="72" y="34">06 / BUNDLEFLOW</text>
+      <text class="title" x="72" y="34">10 / BUNDLEFLOW</text>
       <text class="copy" x="72" y="58">A Web3 reimagining of Splitwise for gasless micro-payments, built on Aptos. React/TypeScript app with Petra</text>
       <text class="copy" x="72" y="76">wallet integration, QR-code group joining, and gasless batch settlement via the SmoothSend SDK.</text>
       <text class="copy" x="72" y="94">Winner, SmoothSend Sponsorship Track — Ctrl+Alt+Vibe (MSIT).</text>
       <text class="meta" x="72" y="134">TYPESCRIPT · REACT · APTOS · PETRA WALLET · SMOOTHSEND SDK</text>
     </g>
-    <g class="row r7" transform="translate(0 972)">
+    <g class="row r11" transform="translate(0 1612)">
       <rect class="card" x="48" y="8" width="904" height="140" rx="8"/>
-      <text class="title" x="72" y="34">07 / CREATOR_X</text>
+      <text class="title" x="72" y="34">11 / CREATOR_X</text>
       <text class="copy" x="72" y="58">A Web3/AI marketplace where each creator has a tradeable ERC-1155 “Fan Pass” token, priced by an on-chain</text>
       <text class="copy" x="72" y="76">bonding curve that's continuously modulated by an off-chain NLP sentiment engine tracking creator engagement.</text>
       <text class="copy" x="72" y="94">Includes scheduled trading windows, per-creator circuit breakers, and a Flutter app with live candlestick charts.</text>
       <text class="meta" x="72" y="134">SOLIDITY · ERC-1155 · BONDING CURVE · NLP SENTIMENT · FLUTTER</text>
     </g>
-    <g class="row r8" transform="translate(0 1132)">
+    <g class="row r12" transform="translate(0 1772)">
       <rect class="card" x="48" y="8" width="904" height="140" rx="8"/>
-      <text class="title" x="72" y="34">08 / DEBATEMIND</text>
+      <text class="title" x="72" y="34">12 / DEBATEMIND</text>
       <text class="copy" x="72" y="58">A multi-agent debate simulator where a reinforcement-learning-coached debater faces off against a static</text>
       <text class="copy" x="72" y="76">opponent LLM, judged in real time on logic, relevance, clarity, and persuasiveness. The RL agent (epsilon-greedy</text>
       <text class="copy" x="72" y="94">bandit) picks a new argument strategy each round based on the judge's score, with a dashboard visualizing the</text>

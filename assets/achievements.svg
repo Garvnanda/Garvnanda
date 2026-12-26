@@ -1,4 +1,4 @@
-<svg viewBox="0 0 1000 268" width="1000" height="268" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Achievements — VisionX Hackathon runner-up, Ctrl+Alt+Vibe SmoothSend track winner">
+<svg viewBox="0 0 1000 640" width="1000" height="640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Achievements — The Corporate Glitch runner-up, INNOVORTEX 4.0 winner, Hacktoberfest Hack Day 1st place, VisionX Hackathon runner-up, Ctrl+Alt+Vibe SmoothSend track winner">
   <style>
     :root { --ink:#222222; --panel:#F8F9FA; --rule:#E1E4E8; --muted:#888888; }
     @media (prefers-color-scheme:dark) { :root { --ink:#DDDDDD; --panel:#161616; --rule:#333333; --muted:#777777; } }
@@ -10,7 +10,7 @@
     .where { fill:var(--muted); font-size:10.5px; letter-spacing:2; }
     .when { fill:var(--muted); font-size:10.5px; letter-spacing:1.5; }
     .copy { fill:var(--ink); font-size:12px; opacity:.92; }
-    .r1{animation-delay:.05s}.r2{animation-delay:.15s}
+    .r1{animation-delay:.05s}.r2{animation-delay:.15s}.r3{animation-delay:.25s}.r4{animation-delay:.35s}.r5{animation-delay:.45s}
     @media (prefers-reduced-motion:reduce) { .row { animation:none; opacity:1; } }
     :root { --ink: #000000; --panel: #FFFFFF; --rule: #000000; --muted: #000000; }
   </style>
@@ -18,13 +18,37 @@
   <g class="mono">
     <g class="row r1" transform="translate(0 12)">
       <rect class="card" x="48" y="8" width="904" height="112" rx="8"/>
+      <text class="award" x="72"  y="36">1st Runner-Up — The Corporate Glitch ’26</text>
+      <text class="when"  x="928" y="36" text-anchor="end">NOV 2026</text>
+      <text class="where" x="72"  y="56">BUILDERS HUB AT PAYTM, DELHI · 4,000+ REGISTRATIONS</text>
+      <text class="copy"  x="72" y="84">Anchor — a prompt-injection firewall for AI agents. Reads open-weight model activations to catch injections</text>
+      <text class="copy"  x="72" y="102">hidden in web pages and tool outputs, and blocks protected tool calls before they run.</text>
+    </g>
+    <g class="row r2" transform="translate(0 136)">
+      <rect class="card" x="48" y="8" width="904" height="112" rx="8"/>
+      <text class="award" x="72"  y="36">Winner — INNOVORTEX 4.0</text>
+      <text class="when"  x="928" y="36" text-anchor="end">NOV 2026</text>
+      <text class="where" x="72"  y="56">TECHNEEDS IGDTUW</text>
+      <text class="copy"  x="72" y="84">Karigar — a multi-agent AI jewellery designer. Turns Hinglish/English requests into three castable 3D designs,</text>
+      <text class="copy"  x="72" y="102">each solved to the customer’s gold weight within 0.1 g, with an itemised quote.</text>
+    </g>
+    <g class="row r3" transform="translate(0 260)">
+      <rect class="card" x="48" y="8" width="904" height="112" rx="8"/>
+      <text class="award" x="72"  y="36">1st Place — Hacktoberfest Hack Day 2026</text>
+      <text class="when"  x="928" y="36" text-anchor="end">OCT 2026</text>
+      <text class="where" x="72"  y="56">GDG ON CAMPUS USICT × MLH</text>
+      <text class="copy"  x="72" y="84">Anchor — a linear probe on Qwen2.5-0.5B activations, reaching 0.998 AUROC on a held-out test set where a</text>
+      <text class="copy"  x="72" y="102">keyword filter reached 0.556.</text>
+    </g>
+    <g class="row r4" transform="translate(0 384)">
+      <rect class="card" x="48" y="8" width="904" height="112" rx="8"/>
       <text class="award" x="72"  y="36">1st Runner-Up &#8212; VisionX Hackathon</text>
       <text class="when"  x="928" y="36" text-anchor="end">MAR 2026</text>
       <text class="where" x="72"  y="56">GEEKSFORGEEKS</text>
       <text class="copy"  x="72" y="84">DevLens &#8212; an AI onboarding navigator for unfamiliar codebases. Built the complete frontend and assisted</text>
       <text class="copy"  x="72" y="102">with the RAG-based issue-to-code mapping setup (AWS Titan v2 + ChromaDB); backend built by teammate.</text>
     </g>
-    <g class="row r2" transform="translate(0 136)">
+    <g class="row r5" transform="translate(0 508)">
       <rect class="card" x="48" y="8" width="904" height="112" rx="8"/>
       <text class="award" x="72"  y="36">Winner, SmoothSend Sponsorship Track &#8212; Ctrl+Alt+Vibe</text>
       <text class="when"  x="928" y="36" text-anchor="end">NOV 2025</text>
