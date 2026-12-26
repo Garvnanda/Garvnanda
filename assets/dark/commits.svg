@@ -18,7 +18,7 @@
 
   <text class="mono" x="24" y="60" font-size="13" fill="var(--accent)">garv@github <tspan fill="var(--dim)">~</tspan> % <tspan fill="var(--bone)">git log --oneline -6</tspan></text>
 
-  
+  <text class="mono row" style="animation-delay:0.00s" x="24" y="92" font-size="13"><tspan fill="var(--accent)">PORTFOLIO</tspan><tspan fill="var(--dim)"> — </tspan><tspan fill="var(--bone)">version 1 completed</tspan></text>
   
   
   
