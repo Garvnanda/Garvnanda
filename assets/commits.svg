@@ -18,10 +18,10 @@
 
   <text class="mono" x="24" y="60" font-size="13" fill="var(--accent)">garv@github <tspan fill="var(--dim)">~</tspan> % <tspan fill="var(--bone)">git log --oneline -6</tspan></text>
 
-  <text class="mono row" style="animation-delay:0.00s" x="24" y="92" font-size="13"><tspan fill="var(--accent)">PORTFOLIO</tspan><tspan fill="var(--dim)"> — </tspan><tspan fill="var(--bone)">Do not let browsers keep a 404 for a year</tspan></text>
-  <text class="mono row" style="animation-delay:0.08s" x="24" y="116" font-size="13"><tspan fill="var(--accent)">Garvnanda</tspan><tspan fill="var(--dim)"> — </tspan><tspan fill="var(--bone)">Merge pull request #25 from Garvnanda/readme-v2</tspan></text>
-  <text class="mono row" style="animation-delay:0.16s" x="24" y="140" font-size="13"><tspan fill="var(--accent)">Garvnanda</tspan><tspan fill="var(--dim)"> — </tspan><tspan fill="var(--bone)">Merge pull request #24 from Garvnanda/readme-v2</tspan></text>
-  <text class="mono row" style="animation-delay:0.24s" x="24" y="164" font-size="13"><tspan fill="var(--accent)">PORTFOLIO</tspan><tspan fill="var(--dim)"> — </tspan><tspan fill="var(--bone)">version 1 completed</tspan></text>
-  
-  
+  <text class="mono row" style="animation-delay:0.00s" x="24" y="92" font-size="13"><tspan fill="var(--accent)">PORTFOLIO</tspan><tspan fill="var(--dim)"> — </tspan><tspan fill="var(--bone)">Let the owner add sections in the panel</tspan></text>
+  <text class="mono row" style="animation-delay:0.08s" x="24" y="116" font-size="13"><tspan fill="var(--accent)">Garvnanda</tspan><tspan fill="var(--dim)"> — </tspan><tspan fill="var(--bone)">docs: replace resume PDF with December 2026 version</tspan></text>
+  <text class="mono row" style="animation-delay:0.16s" x="24" y="140" font-size="13"><tspan fill="var(--accent)">PORTFOLIO</tspan><tspan fill="var(--dim)"> — </tspan><tspan fill="var(--bone)">Do not let browsers keep a 404 for a year</tspan></text>
+  <text class="mono row" style="animation-delay:0.24s" x="24" y="164" font-size="13"><tspan fill="var(--accent)">Garvnanda</tspan><tspan fill="var(--dim)"> — </tspan><tspan fill="var(--bone)">Merge pull request #25 from Garvnanda/readme-v2</tspan></text>
+  <text class="mono row" style="animation-delay:0.32s" x="24" y="188" font-size="13"><tspan fill="var(--accent)">Garvnanda</tspan><tspan fill="var(--dim)"> — </tspan><tspan fill="var(--bone)">Merge pull request #24 from Garvnanda/readme-v2</tspan></text>
+  <text class="mono row" style="animation-delay:0.40s" x="24" y="212" font-size="13"><tspan fill="var(--accent)">PORTFOLIO</tspan><tspan fill="var(--dim)"> — </tspan><tspan fill="var(--bone)">version 1 completed</tspan></text>
 </svg>
